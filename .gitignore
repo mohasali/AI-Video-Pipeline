@@ -1,0 +1,33 @@
+# Secrets — never commit these
+.env
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Generated output & large local assets
+output/
+test_flow_audio/
+models/*.pth
+models/*.index
+assets/backgrounds/*
+assets/music/*
+assets/characters/*
+!assets/backgrounds/.gitkeep
+!assets/music/.gitkeep
+!assets/characters/.gitkeep
+
+# Local tooling
+ngrok.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,28 @@
+# Secrets
+.env
+credentials.json
+token.json
+
+# Python cruft
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Generated output
+output/
+test_flow_audio/
+
+# Large assets — mount these as volumes instead of baking into the image
+models/
+assets/backgrounds/
+assets/music/
+assets/characters/
+
+# Local tooling & repo files
+ngrok.exe
+.git/
+.gitignore
+README.md
+tests/
